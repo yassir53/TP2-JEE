@@ -1,0 +1,79 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+
+<style>
+    footer {
+        background: #2c3e50;
+        color: white;
+        padding: 30px 0;
+        margin-top: 50px;
+    }
+
+    .footer-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .footer-links {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-bottom: 20px;
+    }
+
+    .footer-links a {
+        color: #ecf0f1;
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+        color: #3498db;
+    }
+
+    .footer-info {
+        margin-top: 20px;
+        padding-top: 20px;
+        border-top: 1px solid #34495e;
+    }
+
+
+    .social-icons a {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        background: #34495e;
+        border-radius: 50%;
+        line-height: 40px;
+        text-align: center;
+        color: white;
+        text-decoration: none;
+        transition: background 0.3s;
+    }
+
+    .social-icons a:hover {
+        background: #3498db;
+    }
+</style>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-links">
+            <a href="#about">À propos</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+            <a href="#privacy">Politique de confidentialité</a>
+        </div>
+
+        <div class="footer-info">
+            <p style="margin-top: 10px; font-size: 14px; color: #95a5a6;">
+                Compteur de visites : <strong><%= count %></strong>
+            </p>
+
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
